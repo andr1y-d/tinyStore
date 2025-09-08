@@ -1,0 +1,61 @@
+.footer-container {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #F5F5F5;
+    padding: 15px 0;
+}
+
+.footer-logo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo {
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+.footer-socials-container {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-socials-container div {
+    cursor: pointer;
+}
+
+.footer-info-container {
+    display: flex;
+    gap: 40px;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-title {
+    font-weight: bolder;
+}
+
+.footer-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.footer-desc div {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+}
+
+.footer-desc div , .footer-desc div a {
+    color: gray;
+    text-decoration: none;
+    cursor: pointer;
+}

@@ -1,0 +1,86 @@
+
+.nav-container {
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 16px 40px;
+}
+
+.nav-container li {
+    list-style: none;
+}
+
+.nav-container li a {
+    color: black;
+    text-decoration: none;
+}
+
+.logo-nav-container {
+    align-items: center;
+    display: flex;
+    padding: 0 40px;
+    justify-content: space-between;
+    border-top: 1px solid #A6A6A6;
+    border-bottom: 1px solid #A6A6A6;
+    height: 65px;
+}
+
+.language-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.language-toogler span {
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.logo-container {
+    font-weight: bolder;
+    font-size: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+
+.usrac-container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    background: #F4F4F4;
+    padding: 5px 15px;
+    gap: 5px;
+}
+
+.input-container input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.actions-container {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.menu-container {
+    display: flex;
+    padding: 10px 0;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    font-size: 13px;
+}
+
+.menu-container .menu {
+    cursor: pointer;
+}

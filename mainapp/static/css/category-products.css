@@ -1,0 +1,32 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.container.reverse {
+    flex-direction: row-reverse;
+}
+
+.categories-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 40%;
+    max-width: 600px;
+    flex-shrink: 0;
+}
+
+.banner-container {
+    height: auto;
+}
+
+.categories-container,
+.banner-container {
+    width: 40%;
+    max-width: 600px;
+    flex-shrink: 0;
+}
+

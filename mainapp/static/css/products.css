@@ -1,0 +1,124 @@
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, 230px);
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+}
+
+.products-container.small {
+    grid-template-columns: repeat(2, 230px);
+}
+
+.product-card {
+    width: 230px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-image {
+    width: 230px;
+    height: 270px;
+    background: gray;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.title-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product-available {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.product-available.search {
+    margin: 0;
+}
+
+.product-info .product-title, .product-info .product-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+
+.prev-price {
+    color: rgba(116,116,116,0.92);
+    text-decoration: line-through;
+    font-size: 13px;
+}
+
+.prev-price.search {
+    font-size: 16px;
+}
+
+.rating-container {
+    position: relative;
+    width: 72px;
+    height: 13px;
+}
+
+.stars-base,
+.stars-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.stars-base {
+    width: 100%;
+}
+
+.stars-fill {
+    white-space: nowrap;
+}
+
+
+.show-rating {
+    position: absolute;
+    width: 90%;
+    overflow: hidden;
+}
+
+.fav-button {
+    cursor: pointer;
+}
+
+.fav-button.in-favourites path {
+    fill: red;
+}
+
+#load-more, #load-more-search {
+    padding: 10px 45px;
+    margin: 15px 0;
+}
+
+#load-more, #load-more-normal, #load-more-reverse, #load-more-search {
+    background: transparent;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+#load-more-normal, #load-more-reverse {
+    width: 100%;
+    max-width: 490px;
+    padding: 10px 0;
+}
+
+.button-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

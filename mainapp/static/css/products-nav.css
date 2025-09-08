@@ -1,0 +1,19 @@
+.products-nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+    padding: 15px 0;
+    box-sizing: border-box;
+}
+
+.products-nav div {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.products-nav .selected {
+    color: black;
+    text-decoration: underline;
+}
