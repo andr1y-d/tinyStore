@@ -1,4 +1,11 @@
 {% extends 'base.html' %}
 {% block content %}
-    <h1>GW TEST</h1>
+    {% include 'components/header.html' %}
+    {% include 'components/slider.html' %}
+    {% include 'components/products-nav.html' %}
+    {% include 'components/products.html' %}
+    {% include 'components/description.html' %}
+    {% include "components/category-products.html" with reverse=False %}
+    {% include "components/category-products.html" with reverse=True %}
+    {% include "components/footer.html" %}
 {% endblock %}

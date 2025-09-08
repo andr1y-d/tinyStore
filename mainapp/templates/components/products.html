@@ -1,0 +1,21 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/products.css' %}">
+
+<div class="products-container" id="product-list">
+
+</div>
+
+<div class="button-container">
+  <button id="load-more">Переглянути всі знижки</button>
+</div>
+
+{{ products|json_script:"products-data" }}
+
+<script>
+  const products = JSON.parse(document.getElementById("products-data").textContent);
+  window.products = products;
+</script>
+
+<script src="{% static 'js/products-loadMore.js' %}"></script>
+<script src="{% static 'js/products-displayPrice.js' %}"></script>
+<script src="{% static 'js/add-to-favourites.js' %}"></script>

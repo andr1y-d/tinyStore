@@ -1,0 +1,25 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/slider.css' %}">
+
+<div class="slider">
+  <div class="slides">
+    {% for slide in slides %}
+      <img class="slide" src="{{ slide.image }}" alt="{{ slide.name }}">
+    {% endfor %}
+  </div>
+
+  <div class="prev">
+    <svg width="15" height="28" viewBox="0 0 15 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M14 1L1 14L14 27" stroke="black"/>
+    </svg>
+  </div>
+
+  <div class="next">
+    <svg width="15" height="28" viewBox="0 0 15 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M1 1L14 14L1 27" stroke="black"/>
+    </svg>
+  </div>
+
+</div>
+
+<script src="../../static/js/slider.js"></script>

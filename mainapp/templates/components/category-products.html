@@ -1,0 +1,23 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/products.css' %}">
+<link rel="stylesheet" href="{% static 'css/category-products.css' %}">
+
+<div class="container {% if reverse %}reverse{% endif %}">
+  <div class="categories-container">
+    <div class="products-container small {% if reverse %}reverse{% endif %}" id="product-list-{{ reverse|yesno:'reverse,normal' }}">
+
+    </div>
+
+    <div class="button-container">
+      <button id="load-more-{{ reverse|yesno:'reverse,normal' }}">Переглянути ще</button>
+    </div>
+  </div>
+
+  <div class="banner-container">
+    {% for category in categories %}
+      {% if forloop.first %}
+        <img class="category" src="{{ category.image }}" alt="{{ category.name }}">
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
