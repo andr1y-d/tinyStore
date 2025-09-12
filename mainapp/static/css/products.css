@@ -122,3 +122,34 @@
     justify-content: center;
     align-items: center;
 }
+
+@media (max-width: 1070px) {
+    .products-container {
+        grid-template-columns: repeat(3, 230px);
+    }
+}
+
+@media (max-width: 800px) {
+    .products-container {
+        grid-template-columns: repeat(2, 230px);
+    }
+}
+
+@media (max-width: 520px) {
+    .products-container {
+        grid-template-columns: repeat(1, 80%);
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .product-image {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    #load-more {
+        width: 80%;
+    }
+}

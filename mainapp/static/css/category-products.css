@@ -3,6 +3,7 @@
     flex-direction: row;
     justify-content: center;
     margin: 30px 0;
+    gap: 20px;
 }
 
 .container.reverse {
@@ -21,12 +22,61 @@
 
 .banner-container {
     height: auto;
+    width: 40%;
 }
 
 .categories-container,
 .banner-container {
-    width: 40%;
     max-width: 600px;
     flex-shrink: 0;
+    overflow: hidden;
 }
 
+.categories-container {
+    width: auto;
+}
+
+@media (max-width: 1070px) {
+    .container,
+    .container.reverse {
+        flex-direction: column;
+    }
+
+    .banner-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .banner-container img {
+        width: 490px;
+        height: auto;
+    }
+
+    .categories-container,
+    .banner-container,
+    .products-container.small {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .products-container.small {
+        grid-template-columns: repeat(1, 80%);
+    }
+
+    #load-more-normal,
+    #load-more-reverse {
+        width: 80%;
+    }
+
+    .banner-container {
+        height: 200px;
+    }
+
+    .banner-container img {
+        width: 80%;
+    }
+}

@@ -59,3 +59,23 @@
     text-decoration: none;
     cursor: pointer;
 }
+
+@media (max-width: 470px) {
+    .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .footer-logo-container {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 80%;
+    }
+
+    .footer-info-container {
+        width: 80%;
+        justify-content: space-between;
+    }
+}

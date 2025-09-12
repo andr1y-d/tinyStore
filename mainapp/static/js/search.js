@@ -77,8 +77,8 @@ input.addEventListener("input", e => {
   }
 
   timeout = setTimeout(() => {
-    if (query.length > 0) {
+    if (query.length > 1) {
       searchProducts(query);
     }
-  }, 300);
+  }, 500);
 });
